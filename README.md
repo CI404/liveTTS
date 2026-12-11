@@ -1,7 +1,7 @@
 # liveTTS · 端侧 AI 角色伴侣
 
 > 一个完全跑在手机上的角色伴侣：Live2D 立绘、本地语音合成、端侧语言模型，
-> 不联网、不上传、不需要账号。目前在做鸿蒙版，安卓版排在其后。
+> 默认不联网、不上传、不需要账号。鸿蒙版与安卓版都已跑通「对话 → 语音 → 口型」全链路。
 >
 > 本仓库是**总览**，只放跨项目说明与索引。可执行代码、构建产物分别在各子仓库。
 
@@ -41,7 +41,7 @@
 |---|---|---|
 | [liveTTS-cardstudio](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v1.1.0 | Windows 打包工具：五步向导出卡 + `.pth`→`.ms` 转换。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v1.1.0) |
 | liveTTS-harmony | 开发中，未开源 | 鸿蒙端实测可跑通「对话 → 语音 → 口型」全链路 |
-| liveTTS-android | 规划中 | 排在鸿蒙版稳定之后 |
+| [liveTTS-android](https://github.com/CI404/liveTTS-android) | 开发中 | Kotlin + Compose；端侧 llama.cpp 对话、ONNX 语音、Live2D 口型、系统闹钟、角色卡切换均已跑通 |
 
 打包工具这一版解决的实际问题：社区里的 VITS 模型都是 PyTorch 的 `.pth`，而卡里要用 MindSpore Lite 的 `.ms`，
 中间这道转换原来没有工具。现在 `converter/` 一条命令就能转完 —— 151 MB 的模型约 37 秒，
@@ -67,4 +67,5 @@
 
 ## 许可
 
-尚未确定。在明确之前，各仓库内容请当作「保留所有权利」看待。
+安卓端已采用 **Apache-2.0**（见 [liveTTS-android/LICENSE](https://github.com/CI404/liveTTS-android/blob/main/LICENSE)）。
+其余仓库尚未确定；在明确之前，请当作「保留所有权利」看待。
