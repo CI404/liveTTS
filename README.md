@@ -36,7 +36,7 @@
 
 | 仓库 | 状态 | 说明 |
 |---|---|---|
-| [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 v1.0.0 | 安卓端，Kotlin + Compose。端侧 llama.cpp 对话、ONNX 语音、Live2D 口型、系统闹钟、角色卡切换均已跑通。[下载 APK](https://github.com/CI404/liveTTS-android/releases/tag/v1.0.0) |
+| [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 v1.0.1 | 安卓端，Kotlin + Compose。端侧 llama.cpp 对话、ONNX 语音、Live2D 口型、系统闹钟、角色卡切换均已跑通。[下载 APK](https://github.com/CI404/liveTTS-android/releases/latest) |
 | [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v1.1.0 | 角色卡打包工具（Windows）：五步向导出卡 + `.pth`→`.ms` 转换。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v1.1.0) |
 | liveTTS-harmony | 开发中，暂未开源 | 鸿蒙端（ArkTS + NAPI/C++），实测可跑通「对话 → 语音 → 口型」全链路 |
 
