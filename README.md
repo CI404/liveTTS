@@ -32,6 +32,14 @@
         └──────────────────────────────────┘      └──────────────────────────────┘
 ```
 
+三个子仓库（点击进入）：
+
+| 仓库 | 状态 | 说明 |
+|---|---|---|
+| [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 v1.0.0 | 安卓端：Kotlin + Compose，[下载 APK](https://github.com/CI404/liveTTS-android/releases/tag/v1.0.0) |
+| [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v1.1.0 | 角色卡打包工具（Windows），[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v1.1.0) |
+| liveTTS-harmony | 暂未开源 | 鸿蒙端，稳定后再开 |
+
 角色卡是这条线上的公共格式：手机端负责读，打包工具负责写。
 所以打包工具单独成一个仓库 —— 它跟两套端上实现都不共享代码，只共享 `.lcard` 这一个约定。
 
@@ -41,7 +49,7 @@
 |---|---|---|
 | [liveTTS-cardstudio](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v1.1.0 | Windows 打包工具：五步向导出卡 + `.pth`→`.ms` 转换。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v1.1.0) |
 | liveTTS-harmony | 开发中，未开源 | 鸿蒙端实测可跑通「对话 → 语音 → 口型」全链路 |
-| [liveTTS-android](https://github.com/CI404/liveTTS-android) | 开发中 | Kotlin + Compose；端侧 llama.cpp 对话、ONNX 语音、Live2D 口型、系统闹钟、角色卡切换均已跑通 |
+| [liveTTS-android](https://github.com/CI404/liveTTS-android) | 已发布 v1.0.0 | Kotlin + Compose；端侧 llama.cpp 对话、ONNX 语音、Live2D 口型、系统闹钟、角色卡切换均已跑通。[下载](https://github.com/CI404/liveTTS-android/releases/tag/v1.0.0) |
 
 打包工具这一版解决的实际问题：社区里的 VITS 模型都是 PyTorch 的 `.pth`，而卡里要用 MindSpore Lite 的 `.ms`，
 中间这道转换原来没有工具。现在 `converter/` 一条命令就能转完 —— 151 MB 的模型约 37 秒，
