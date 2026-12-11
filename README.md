@@ -39,9 +39,13 @@
 
 | 仓库 | 状态 | 说明 |
 |---|---|---|
-| [liveTTS-cardstudio](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v1.0.0 | Windows 打包工具，[直接下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v1.0.0) |
+| [liveTTS-cardstudio](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v1.1.0 | Windows 打包工具：五步向导出卡 + `.pth`→`.ms` 转换。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v1.1.0) |
 | liveTTS-harmony | 开发中，未开源 | 鸿蒙端实测可跑通「对话 → 语音 → 口型」全链路 |
 | liveTTS-android | 规划中 | 排在鸿蒙版稳定之后 |
+
+打包工具这一版解决的实际问题：社区里的 VITS 模型都是 PyTorch 的 `.pth`，而卡里要用 MindSpore Lite 的 `.ms`，
+中间这道转换原来没有工具。现在 `converter/` 一条命令就能转完 —— 151 MB 的模型约 37 秒，
+产出的模型文件与端上正在用的逐字节一致。
 
 ## 设计上想清楚的几件事
 
