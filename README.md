@@ -18,7 +18,7 @@
  ┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐
  │ liveTTS-harmony      │  │ liveTTS-android      │  │ liveTTS-cardstudio   │
  │ 鸿蒙版（开发中）     │  │ 安卓版（已发布）     │  │ 角色卡打包工具       │
- │                      │  │                      │  │ ✅ 已发布 v2.0.0     │
+ │                      │  │                      │  │ ✅ 已发布 v2.1.0     │
  │ ArkTS + NAPI(C++)    │  │ Kotlin + Compose     │  │ Windows 桌面程序     │
  │ MindSpore Lite 语音  │  │ ONNX Runtime 语音    │  │ 把素材打成 .lcard    │
  │ llama.cpp 端侧 LLM   │  │ llama.cpp 端侧 LLM   │  │ 101 条校验           │
@@ -37,7 +37,7 @@
 | 仓库 | 状态 | 说明 |
 |---|---|---|
 | [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 v1.0.1 | 安卓端，Kotlin + Compose。端侧 llama.cpp 对话、ONNX 语音、Live2D 口型、系统闹钟、角色卡切换均已跑通。[下载 APK](https://github.com/CI404/liveTTS-android/releases/latest) |
-| [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v2.0.0 | 角色卡打包工具（Windows）：五步向导 + `.pth`→`.ms` 转换 + v3 卡（PMX 烘焙 / Live2D 匹配）。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v2.0.0) |
+| [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v2.1.0 | 角色卡打包工具（Windows）：五步向导（已接 v3）+ `.pth`→`.ms` 转换 + v3 卡（PMX 烘焙 / Live2D 匹配）。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v2.1.0) |
 | liveTTS-harmony | 开发中，暂未开源 | 鸿蒙端（ArkTS + NAPI/C++），实测可跑通「对话 → 语音 → 口型」全链路 |
 
 角色卡是这条线上的公共格式：手机端负责读，打包工具负责写。
