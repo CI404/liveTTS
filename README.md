@@ -18,7 +18,7 @@
  ┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐
  │ liveTTS-harmony      │  │ liveTTS-android      │  │ liveTTS-cardstudio   │
  │ 鸿蒙版（开发中）     │  │ 安卓版（已发布）     │  │ 角色卡打包工具       │
- │                      │  │                      │  │ ✅ 已发布 v1.1.0     │
+ │                      │  │                      │  │ ✅ 已发布 v2.0.0     │
  │ ArkTS + NAPI(C++)    │  │ Kotlin + Compose     │  │ Windows 桌面程序     │
  │ MindSpore Lite 语音  │  │ ONNX Runtime 语音    │  │ 把素材打成 .lcard    │
  │ llama.cpp 端侧 LLM   │  │ llama.cpp 端侧 LLM   │  │ 101 条校验           │
@@ -37,7 +37,7 @@
 | 仓库 | 状态 | 说明 |
 |---|---|---|
 | [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 v1.0.1 | 安卓端，Kotlin + Compose。端侧 llama.cpp 对话、ONNX 语音、Live2D 口型、系统闹钟、角色卡切换均已跑通。[下载 APK](https://github.com/CI404/liveTTS-android/releases/latest) |
-| [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v1.1.0 | 角色卡打包工具（Windows）：五步向导出卡 + `.pth`→`.ms` 转换。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v1.1.0) |
+| [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v2.0.0 | 角色卡打包工具（Windows）：五步向导 + `.pth`→`.ms` 转换 + v3 卡（PMX 烘焙 / Live2D 匹配）。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v2.0.0) |
 | liveTTS-harmony | 开发中，暂未开源 | 鸿蒙端（ArkTS + NAPI/C++），实测可跑通「对话 → 语音 → 口型」全链路 |
 
 角色卡是这条线上的公共格式：手机端负责读，打包工具负责写。
@@ -47,6 +47,8 @@
 
 社区里的 VITS 模型都是 PyTorch 的 `.pth`，而卡里要用 MindSpore Lite 的 `.ms`，中间这道转换原来没有工具。
 现在 `converter/` 一条命令就能转完 —— 151 MB 的模型约 37 秒，产出的模型文件与端上正在用的逐字节一致。
+
+2.0.0 起也支持 v3 卡：外观可以用 PMX 等 3D 模型，Live2D 模型由用户单独导入，卡片只记匹配线索，两边用 `bindings.json` 绑定。
 
 ## 设计上想清楚的几件事
 
