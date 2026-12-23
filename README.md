@@ -17,7 +17,7 @@
             ▼                         ▼                          ▼
  ┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐
  │ liveTTS-harmony      │  │ liveTTS-android      │  │ liveTTS-cardstudio   │
- │ 鸿蒙版（开发中）     │  │ 安卓版（已发布）     │  │ 角色卡打包工具       │
+ │ 鸿蒙版（已开源）     │  │ 安卓版（已发布）     │  │ 角色卡打包工具       │
  │                      │  │                      │  │ ✅ 已发布 v2.3.0     │
  │ ArkTS + NAPI(C++)    │  │ Kotlin + Compose     │  │ Windows 桌面程序     │
  │ MindSpore Lite 语音  │  │ ONNX Runtime 语音    │  │ 把素材打成 .lcard    │
@@ -38,7 +38,9 @@
 |---|---|---|
 | [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 v1.0.1 | 安卓端，Kotlin + Compose。端侧 llama.cpp 对话、ONNX 语音、Live2D 口型、系统闹钟、角色卡切换均已跑通。[下载 APK](https://github.com/CI404/liveTTS-android/releases/latest) |
 | [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v2.3.0 | 角色卡打包工具（Windows）：五步向导（v3 + 语言校验 + 界面简化美化）+ `.pth`→`.ms` 转换 + v3 卡（PMX 烘焙 / Live2D 匹配）。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v2.3.0) |
-| liveTTS-harmony | 开发中，暂未开源 | 鸿蒙端（ArkTS + NAPI/C++），实测可跑通「对话 → 语音 → 口型」全链路 |
+| [**liveTTS-harmony**](https://github.com/CI404/liveTTS-harmony) | 已开源 v2.0.1 | 鸿蒙端（ArkTS + NAPI/C++）：本地 LLM + VITS 语音 + 自研 Live2D/PMX 引擎 + `.lcard` v3 角色卡；上架版（纯本地）与 GitHub 版（可选联网）同包名。[GitHub Release / unsigned HAP](https://github.com/CI404/liveTTS-harmony/releases/tag/v2.0.1)（HOKit 等自签后侧载） |
+
+> 鸿蒙版 GitHub Release 的 unsigned HAP 为 `cloud` 形态（可联网），构建产物内置了 Live2D Cubism Core；[liveTTS-harmony](https://github.com/CI404/liveTTS-harmony) 源码仓库不含 Core、证书、密码、模型权重或角色卡。
 
 角色卡是这条线上的公共格式：手机端负责读，打包工具负责写。
 所以打包工具单独成一个仓库 —— 它跟两套端上实现都不共享代码，只共享 `.lcard` 这一个约定。
@@ -67,9 +69,8 @@
 - **模型权重**：端侧语言模型有 1~2.4 GB，语音模型近百 MB，都不进仓库
 - **角色素材**：Live2D 模型、立绘贴图、音色模型分别有自己的许可，**各仓库源码里一份都不放**。
   仅安卓端的「完整版 APK」为了让人装完就能看到效果，打包了随包体验用的角色素材 —— 那部分版权归原作者，不适用代码许可
-- **构建产物**：不进仓库。安卓端与打包工具的成品都走各自的 Releases
+- **构建产物**：不进仓库。安卓端、鸿蒙端与打包工具的成品都走各自的 Releases
 
 ## 许可
 
-安卓端已采用 **Apache-2.0**（见 [liveTTS-android/LICENSE](https://github.com/CI404/liveTTS-android/blob/main/LICENSE)）。
-其余仓库尚未确定；在明确之前，请当作「保留所有权利」看待。
+安卓端与鸿蒙端均已采用 **Apache-2.0**（[liveTTS-android/LICENSE](https://github.com/CI404/liveTTS-android/blob/main/LICENSE)、[liveTTS-harmony/LICENSE](https://github.com/CI404/liveTTS-harmony/blob/main/LICENSE)）；角色卡打包工具 CardStudio 采用 GPL-3.0（见 [liveTTS-cardstudio](https://github.com/CI404/liveTTS-cardstudio)）。
