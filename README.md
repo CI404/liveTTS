@@ -36,7 +36,7 @@
 
 | 仓库 | 状态 | 说明 |
 |---|---|---|
-| [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 v2.0.0（对齐鸿蒙 2.0.1） | 安卓端，Kotlin + Compose。端侧 llama.cpp 对话、ONNX 双语语音、Live2D 口型与外置模型库、系统闹钟 / 自然语言提醒、角色卡 v3、记忆 / 日记、主动关怀、可选云端对话与联网工具、隐私合规闸门与首次引导。[下载 APK](https://github.com/CI404/liveTTS-android/releases/tag/v2.0.0) |
+| [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 v2.1.0（对齐鸿蒙 2.0.1 + 并入 GPT 新版） | 安卓端，Kotlin + Compose。端侧 llama.cpp 对话、ONNX 双语语音、**卡内 MindSpore `.ms` 语音**、Live2D 口型与外置模型库、**PMX / glTF / GLB / Spine 多引擎渲染**、系统闹钟 / 自然语言提醒、角色卡 v3、记忆 / 日记、主动关怀、可选云端对话与联网工具、隐私合规闸门与首次引导。[下载 APK](https://github.com/CI404/liveTTS-android/releases/tag/v2.1.0) |
 | [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v2.3.0 | 角色卡打包工具（Windows）：五步向导（v3 + 语言校验 + 界面简化美化）+ `.pth`→`.ms` 转换 + v3 卡（PMX 烘焙 / Live2D 匹配）。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v2.3.0) |
 | [**liveTTS-harmony**](https://github.com/CI404/liveTTS-harmony) | 已开源 v2.0.1 | 鸿蒙端（ArkTS + NAPI/C++）：本地 LLM + VITS 语音 + 自研 Live2D/PMX 引擎 + `.lcard` v3 角色卡；上架版（纯本地）与 GitHub 版（可选联网）同包名。[GitHub Release / unsigned HAP](https://github.com/CI404/liveTTS-harmony/releases/tag/v2.0.1)（HOKit 等自签后侧载） |
 
