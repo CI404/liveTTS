@@ -38,9 +38,11 @@
 |---|---|---|
 | [**liveTTS-android**](https://github.com/CI404/liveTTS-android) | 已发布 3.0.0（与鸿蒙 V3.0.0 对齐：空间/专注/相册/小组件、云端配置加密、多引擎渲染、卡内语音、记忆/日期容错） | 安卓端，Kotlin + Compose。鸿蒙风格新 UI（角色页顶栏/分页设置/角色库/模型馆）、多引擎渲染（Live2D / PMX / glTF / GLB / Spine，鸿蒙自研引擎）、卡内 MindSpore `.ms` 语音 + 回退内置 ONNX、端侧 LLM、本地语音、角色卡 v3、每角色本地长期记忆与主动问候、可选云端对话。[下载 APK](https://github.com/CI404/liveTTS-android/releases/tag/v3.0.0) |
 | [**liveTTS-cardstudio**](https://github.com/CI404/liveTTS-cardstudio) | 已发布 v2.3.0 | 角色卡打包工具（Windows）：五步向导（v3 + 语言校验 + 界面简化美化）+ `.pth`→`.ms` 转换 + v3 卡（PMX 烘焙 / Live2D 匹配）。[下载](https://github.com/CI404/liveTTS-cardstudio/releases/tag/v2.3.0) |
-| [**liveTTS-harmony**](https://github.com/CI404/liveTTS-harmony) | 已开源 v2.0.1 | 鸿蒙端（ArkTS + NAPI/C++）：本地 LLM + VITS 语音 + 自研 Live2D/PMX 引擎 + `.lcard` v3 角色卡；上架版（纯本地）与 GitHub 版（可选联网）同包名。[GitHub Release / unsigned HAP](https://github.com/CI404/liveTTS-harmony/releases/tag/v2.0.1)（HOKit 等自签后侧载） |
+| [**liveTTS-harmony**](https://github.com/CI404/liveTTS-harmony) | 已开源 3.1.0 源码（RC3） | 鸿蒙端（ArkTS + NAPI/C++）：本地 LLM + VITS 语音 + 自研 Live2D/PMX 引擎 + `.lcard` v3 角色卡；3.1.0 统一角色智能与联网、气泡拖动、工具直出与 PMX 默认姿态。上架版（纯本地）与 GitHub 版（可选联网）同包名。[源码](https://github.com/CI404/liveTTS-harmony) · [Releases](https://github.com/CI404/liveTTS-harmony/releases)（unsigned HAP 自签后侧载） |
 
 > 鸿蒙版 GitHub Release 的 unsigned HAP 为 `cloud` 形态（可联网），构建产物内置了 Live2D Cubism Core；[liveTTS-harmony](https://github.com/CI404/liveTTS-harmony) 源码仓库不含 Core、证书、密码、模型权重或角色卡。
+>
+> 鸿蒙端当前源码为 **3.1.0 / 3010000（RC3）**；安卓端当前发布 **3.0.0**，对齐的是鸿蒙 V3.0.0 基线，3.1.0 的统一角色智能/联网等增量尚未合入 Android，后续单独更新。鸿蒙 3.1.0 的 GitHub Release 安装包资产由维护者上传，下载时以 Release 页面版本与校验值为准。
 
 角色卡是这条线上的公共格式：手机端负责读，打包工具负责写。
 所以打包工具单独成一个仓库 —— 它跟两套端上实现都不共享代码，只共享 `.lcard` 这一个约定。

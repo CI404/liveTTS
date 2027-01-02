@@ -2,7 +2,7 @@
 
 `privacy.html` / `terms.html` 是 LiveTTS 的隐私政策与用户协议，用于应用市场填写「隐私政策网址」。
 
-- **不要直接改这里的 HTML**：源文件在开发仓库 `STORE-READY/store/copy/` 的 Markdown，改完重新转出。
+- **不要直接改这里的 HTML**：`privacy.html` / `terms.html` 由同内容 Markdown 转出；修改条款时请同步更新各端应用内的协议文本（`liveTTS-harmony` 的 `entry/src/main/resources/rawfile/legal/`、`liveTTS-android` 的 `app/src/main/assets/legal/`）。
 - 页面地址（Pages 开启后）：
   - https://ci404.github.io/liveTTS/privacy.html
   - https://ci404.github.io/liveTTS/terms.html
